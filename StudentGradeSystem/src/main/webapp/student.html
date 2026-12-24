@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的成绩 - 4A 班级成绩管理</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="logo">4A 班级成绩<em>学生查询</em></div>
+        <nav class="nav">
+            <a class="active" href="#mine">我的成绩</a>
+            <a href="#compare">班级对比</a>
+        </nav>
+        <div class="foot">
+            <span class="who" id="who"></span>
+            <button class="btn outline small" id="logoutBtn" type="button">退出登录</button>
+        </div>
+    </aside>
+
+    <main class="content">
+        <div class="page-head">
+            <h1>我的成绩单</h1>
+            <p id="classInfo">成绩由任课教师录入，如有疑问请联系教师</p>
+        </div>
+
+        <section class="tiles">
+            <div class="tile">
+                <div class="cap">学号</div>
+                <div class="num" id="myId" style="font-size: 22px;">-</div>
+            </div>
+            <div class="tile">
+                <div class="cap">姓名</div>
+                <div class="num" id="myName" style="font-size: 22px;">-</div>
+            </div>
+            <div class="tile">
+                <div class="cap">总分</div>
+                <div class="num" id="myTotal">0.00</div>
+            </div>
+            <div class="tile">
+                <div class="cap">平均分</div>
+                <div class="num" id="myAverage">0.00</div>
+            </div>
+        </section>
+
+        <div class="card-head" style="margin-bottom: 14px;">
+            <h2>各科成绩</h2>
+            <span class="meta" id="rankHint"></span>
+        </div>
+        <section class="score-row" id="scoreGrid">
+            <div class="score-box">
+                <div class="cap">加载中…</div>
+                <div class="val pending">-</div>
+            </div>
+        </section>
+
+        <section class="card" id="compare">
+            <div class="card-head">
+                <h2>与班级对比</h2>
+                <span class="meta">及格线 60 分</span>
+            </div>
+            <table>
+                <thead>
+                <tr>
+                    <th>科目</th>
+                    <th>我的分数</th>
+                    <th>是否及格</th>
+                    <th>班级平均分</th>
+                    <th>班级及格率</th>
+                </tr>
+                </thead>
+                <tbody id="compareBody">
+                <tr>
+                    <td colspan="5" class="muted">加载中…</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</div>
+<script src="js/common.js"></script>
+<script src="js/student.js"></script>
+</body>
+</html>

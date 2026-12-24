@@ -1,0 +1,6 @@
+# 数据库连接模板：复制为同目录下的 db.properties 后按本机环境修改
+# db.properties 已写入 .gitignore，不会提交到仓库，避免泄露密码
+DB_URL=jdbc:mysql://localhost:3306/student_grade_system?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+DB_USERNAME=root
+# 填写本机 MySQL 密码；留空时程序会尝试读取同名环境变量 DB_PASSWORD
+DB_PASSWORD=
